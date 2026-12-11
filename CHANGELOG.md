@@ -4,6 +4,10 @@
 - feat!: Required Node.js ^22.22.2 || ^24.15.0 || >=26.0.0.
 - chore: Updated development dependencies.
 
+### 2026-10-02 / 3.0.0
+
+- chore: Updated dependencies.
+
 ### 2025-11-30 / 2.0.5
 
 - fix: Remove broken rule.
