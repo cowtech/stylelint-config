@@ -1,3 +1,9 @@
+### 2026-12-11 / 4.0.0
+
+- feat!: Updated to Stylelint 18, the SCSS 18 preset and stylelint-order 9.
+- feat!: Required Node.js ^22.22.2 || ^24.15.0 || >=26.0.0.
+- chore: Updated development dependencies.
+
 ### 2025-11-30 / 2.0.5
 
 - fix: Remove broken rule.

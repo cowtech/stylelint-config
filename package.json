@@ -1,6 +1,6 @@
 {
   "name": "@cowtech/stylelint-config",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "description": "CowTech stylelint configuration",
   "homepage": "https://github.com/cowtech/stylelint-config/issues",
   "repository": {
@@ -37,17 +37,17 @@
     "postpublish": "git push origin && git push origin -f --tags"
   },
   "dependencies": {
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-prettier-scss": "^1.0.0",
-    "stylelint-config-standard-scss": "^17.0.0",
-    "stylelint-order": "^8.1.1"
+    "stylelint-config-standard-scss": "^18.0.0",
+    "stylelint-order": "^9.0.0"
   },
   "devDependencies": {
-    "@cowtech/eslint-config": "^12.0.1",
-    "eslint": "^10.11.0",
-    "prettier": "^3.9.9"
+    "@cowtech/eslint-config": "^13.0.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2"
   },
   "engines": {
-    "node": ">= 22.21.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   }
 }

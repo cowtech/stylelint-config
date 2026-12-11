@@ -9,6 +9,9 @@ https://sw.cowtech.it/stylelint-config
 
 ## Usage
 
+Requires Stylelint 18 and Node.js `^22.22.2 || ^24.15.0 || >=26.0.0`.
+When upgrading from version 3, review the [Stylelint 18 migration guide](https://stylelint.io/migration-guide/to-18) for changes to CSS validation and configuration.
+
 In your stylelint configuration file, insert one the following statement, depending on your use case:
 
 ```javascript
