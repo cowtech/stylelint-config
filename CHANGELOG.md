@@ -1,3 +1,7 @@
+### 2026-12-11 / 4.0.1
+
+- docs: Restored missing release notes.
+
 ### 2026-12-11 / 4.0.0
 
 - feat!: Updated to Stylelint 18, the SCSS 18 preset and stylelint-order 9.
