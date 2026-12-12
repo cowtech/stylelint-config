@@ -1,8 +1,5 @@
 # @cowtech/stylelint-config
 
-[![Version](https://img.shields.io/npm/v/@cowtech/stylelint-config.svg)](https://npm.im/@cowtech/stylelint-config)
-[![Dependencies](https://img.shields.io/librariesio/release/npm/@cowtech/stylelint-config)](https://libraries.io/npm/@cowtech%2Fstylelint-config)
-
 CowTech stylelint configuration
 
 https://sw.cowtech.it/stylelint-config
